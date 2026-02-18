@@ -1,0 +1,6 @@
+{
+  "name": "Node.js Lint & Test",
+  "description": "ESLint/Biome + TypeScript typecheck + Vitest/Jest on Node 22",
+  "iconName": "nodejs",
+  "categories": ["Node.js"]
+}

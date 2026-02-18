@@ -1,0 +1,6 @@
+{
+  "name": "Swift Lint",
+  "description": "SwiftLint strict mode on macOS",
+  "iconName": "swift",
+  "categories": ["Swift"]
+}
